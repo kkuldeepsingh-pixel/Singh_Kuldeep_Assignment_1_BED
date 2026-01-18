@@ -1,0 +1,29 @@
+{
+  "name": "singh_kuldeep_assignment_1_bed",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kkuldeepsingh-pixel/Singh_Kuldeep_Assignment_1_BED.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kkuldeepsingh-pixel/Singh_Kuldeep_Assignment_1_BED/issues"
+  },
+  "homepage": "https://github.com/kkuldeepsingh-pixel/Singh_Kuldeep_Assignment_1_BED#readme",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.0.9",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
